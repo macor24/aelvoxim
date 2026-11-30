@@ -33,7 +33,7 @@ dependencies = [
     "fastapi==0.139.0",
     "uvicorn[standard]==0.51.0",
     # 代码里 17 个文件直接 import httpx，之前只是靠传递依赖被带进来（未声明）。
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "pydantic==2.13.4",
     "psycopg2-binary==2.9.12",
     # 2026-11-04: 这里只列**代码真正 import 的**包（fastapi/uvicorn/httpx/bcrypt/
@@ -67,7 +67,7 @@ select = ["E9", "F"]
 
 [project.optional-dependencies]
 pg = ["psycopg2-binary>=2.9.0"]
-test = ["pytest>=9.2.0", "httpx>=0.28.1"]
+test = ["pytest>=9.2.0", "httpx>=0.29.0"]
 dev = ["aelvoxim[pg,test]", "build>=1.6.1", "twine>=7.0.0"]
 full = ["aelvoxim[pg]"]
 
