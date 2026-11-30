@@ -5,7 +5,7 @@
 
 # TLS 信任库（GHSA-6q48-6c7w-9gw2 critical：< 2026.10.19 带被泄露的 emSign G3 根）
 # 刻意保留下限：CA 包越新越好
-certifi>=2026.10.19
+certifi>=2026.11.20
 
 # Web framework
 fastapi==0.139.0
